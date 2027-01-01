@@ -45,11 +45,12 @@ C'est la cause la plus probable : je n'ai pas reproduit la panne pour le prouver
 
 Décharger les onglets de Firefox avec la page `about:unloads`, sans les fermer.
 
-> Après avoir déchargé des onglets : 1,8 Gi disponible au lieu de 1,0, et 1,1 Gi d'échange libre au lieu de 26 Mi.
+Après avoir déchargé des onglets : 1,8 Gi disponible au lieu de 1,0, et 1,1 Gi d'échange libre au lieu de 26 Mi.
 
 ## Prévention
 
-> Avant de mettre le PC en veille, éteindre la machine virtuelle et quitter Firefox. Vérifier avec free -h qu'il reste au moins 2 Gi disponibles
+Avant de mettre le PC en veille, éteindre la machine virtuelle et quitter Firefox. Vérifier avec `free -h` qu'il reste au moins 2 Gi disponibles.
+
 ## Ce que j'ai retenu
 
 - Le symptôme était l'écran, mais la cause était ailleurs.

@@ -41,7 +41,7 @@ Depuis mon PC, la connexion était coupée : `Connection reset by peer`.
 
 J'ai commencé par vérifier les comptes et les mots de passe. J'ai vu `passwordauthentication no` et j'ai cru que c'était la panne, parce que je pensais que ce réglage concernait les clés. Je l'ai passé à `yes`, ce qui a rouvert les connexions par mot de passe.
 
-Ce réglage concerne seulement les mots de passe. Pour les clés, c'est `PubkeyAuthentication`. J'ai tout remis à `no` à la fin.
+Ce réglage concerne seulement les mots de passe. Pour les clés, c'est `PubkeyAuthentication`.
 
 ## Cause
 
